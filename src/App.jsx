@@ -8,7 +8,7 @@ const CustomGoogleButton = () => {
     onSuccess: async (tokenResponse) => {
       try {
         // Ahora recibes access_token en lugar de credential
-        const { data } = await axios.post("http://localhost:8080/api/auth/google", {
+        const { data } = await axios.post("https://springboot-docker-i0es.onrender.com/api/auth/google", {
           token: tokenResponse.access_token,
         });
 
